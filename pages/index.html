@@ -2,17 +2,16 @@
         "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
 <html xmlns="http://www.w3.org/1999/html" xml:lang="en">
 <head>
-    <?php include("getroots.php"); ?>
-    <?php include("lib/headcontent.php");
-    ?>
+    {% include "headcontent.html" %}
     <title>CS 211: Introduction to Computer Science II</title>
 </head>
 
 <body>
 <div class="container">
 
-<?php include("lib/pagehead.php"); ?>
-<?php include("lib/sidebar.php"); ?>
+    {% include "pagehead.html" %}
+
+{% include "sidebar.html" %}
 
 <div class="content">
 
@@ -157,8 +156,7 @@ enough that you can apply the same approaches to similar problems.</p>
     proficient computational problem solver. </p>
 </div>
 </div> <!-- class content -->
-
-<?php include("lib/pagefoot.php"); ?>
+    {% include "pagefoot.html" %}
 </div>
 
 </body>

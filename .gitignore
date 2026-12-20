@@ -1,1 +1,42 @@
 .idea
+# Generated website and deployment worktree
+/dist/
+/deploy/
+
+# Python virtual environments
+.venv/
+venv/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+
+# Python build and packaging artifacts
+build/
+*.egg-info/
+.eggs/
+
+# Python testing and analysis caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# JetBrains IDEs (PyCharm, WebStorm, etc.)
+.idea/
+*.iml
+
+# macOS
+.DS_Store
+.AppleDouble
+
+# Editor temporary files
+*~
+*.swp
+*.swo
+
+# Environment variables and local secrets
+.env
+.env.*
+!.env.example
