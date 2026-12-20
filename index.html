@@ -2,17 +2,48 @@
         "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
 <html xmlns="http://www.w3.org/1999/html" xml:lang="en">
 <head>
-    <?php include("getroots.php"); ?>
-    <?php include("lib/headcontent.php");
-    ?>
+    <!-- This is for the <head> section of CIS210 pages,
+     not for the page header in the <body> section. 
+   Include here metadata including css links, etc., 
+   but omit the <title> element which may be specific
+   to each page. 
+   Set $root before calling this.
+-->
+
+<meta http-equiv="content-type" content="text/html; charset=iso-8859-1"/>
+<meta name="description"
+      content="CS 211, Introduction to Computer Science II"/>
+<meta name="author" content="Michal Young"/> 
+
+   <link rel="stylesheet" type="text/css" media="screen"
+         href="cs211.css" />
+   <link rel="stylesheet" type="text/css" media="print"
+         href="lib/cs-211-print.css" />
+
     <title>CS 211: Introduction to Computer Science II</title>
 </head>
 
 <body>
 <div class="container">
 
-<?php include("lib/pagehead.php"); ?>
-<?php include("lib/sidebar.php"); ?>
+    <!-- pagehead.php: Page header to include on each page -->
+
+<div class="pageheader">
+   <div class="title">
+   <h1>CS 211, Winter 2027<br />
+       Introduction to Computer Science II
+   </h1>
+   </div> <!-- title -->
+   </div> <!-- pageheader -->
+<!-- end pagehead.php -->
+
+<!-- sidebar.php:  Sidebar to be replicated on each page 
+     Note links must be relative to site URL-->
+<div class="sidenav">
+  <h2>CS 211</h2>
+  <h3>UH 10-11:20</h3>
+  <h3>129 Mackenzie</h3>
+</div> 
 
 <div class="content">
 
@@ -157,8 +188,18 @@ enough that you can apply the same approaches to similar problems.</p>
     proficient computational problem solver. </p>
 </div>
 </div> <!-- class content -->
+    <!-- pagefoot.php: Page footing to include on each page -->
+<div class="clearer">  </div>
+   <div class="footer">
 
-<?php include("lib/pagefoot.php"); ?>
+   <span style="float: left">
+   Contact <a href="mailto:michal@cs.uoregon.edu?subject=CS 211 web
+   site">webmaster</a>.
+   </span>
+   <span style="float: right">  Based loosely on Transparentia design by Arcsin, from OSWD.org. </span>
+      &nbsp; <!-- Space to put the two floats above.  Setting text justification does not seem to do it. -->
+   </div>
+<!-- End pagefoot.php -->
 </div>
 
 </body>
